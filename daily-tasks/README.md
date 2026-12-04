@@ -43,6 +43,7 @@ The daily tasks build progressive, real-world mastery in modern Java development
 | **Day 18** | Daily Task 18 | Relational Database Concepts | ✅ Completed | Normalisation Workshop: college_registrations spreadsheet normalized step-by-step to 3NF + ER diagram | `day-18: relational-database-concepts` |
 | **Day 19** | Daily Task 19 | CRUD Operations | ✅ Completed | MySQL employees/departments database, 30 rows, 12 filtering/sorting queries, safe transaction updates | `day-19: crud-operations` |
 | **Day 20** | Daily Task 20 | Joins & Aggregations | ✅ Completed | E-commerce 10 reporting queries: anti-join, category revenue, HAVING, self join, UNION, FULL OUTER emulation, COUNT(*)/COUNT(col) | `day-20: joins-aggregations` |
+| **Day 21** | Daily Task 21 | Views, Indexing & Constraints | ✅ Completed | E-commerce integrity constraints, bad-data rejection tests, composite index EXPLAIN before/after, reporting/security views, cascade deletes | `day-21: views-indexing-constraints` |
 
 ---
 
@@ -104,9 +105,13 @@ daily-tasks/
 │   ├── transaction-safe-updates.sql
 │   └── README.md
 │
-└── day-20-joins-aggregations/                # Day 20: E-Commerce Joins & Aggregations
-    ├── ecommerce-setup.sql
-    ├── joins.sql
+├── day-20-joins-aggregations/                # Day 20: E-Commerce Joins & Aggregations
+│   ├── ecommerce-setup.sql
+│   ├── joins.sql
+│   └── README.md
+│
+└── day-21-views-indexing-constraints/        # Day 21: Views, Composite Indexes & Constraints
+    ├── constraints.sql
     └── README.md
 ```
 
