@@ -56,15 +56,15 @@ daily-tasks/
 │
 ├── README.md                                 # Overall Daily Tasks Tracker & Master Documentation
 │
-├── day-1-java-platform-basics/               # Day 1: JVM & Platform Introspection
-├── day-2-language-fundamentals/              # Day 2: Array Manipulation & Slab Calculation
-├── day-3-control-flow/                       # Day 3: ATM Simulator & Maven Build (dev/prod profiles)
-├── day-4-oop-concepts/                       # Day 4: Bank Account Domain & Debugging Walkthrough
-├── day-5-inheritance-polymorphism/           # Day 5: Payment Processing & Polymorphism Hierarchy
-├── day-6-exception-handling/                 # Day 6: Order Processor & Robust Exceptions
-├── day-7-collections-framework/              # Day 7: Library Waitlist & Collection Performance
-├── day-8-collections-framework/              # Day 8: Employee Directory & Map Architectures
-├── day-9-generics/                           # Day 9: Type-safe Generic Toolkit & IO
+├── day-01-java-platform-basics/              # Day 1: JVM & Platform Introspection
+├── day-02-language-fundamentals/             # Day 2: Array Manipulation & Slab Calculation
+├── day-03-control-flow/                      # Day 3: ATM Simulator & Maven Build (dev/prod profiles)
+├── day-04-oop-concepts/                      # Day 4: Bank Account Domain & Debugging Walkthrough
+├── day-05-inheritance-polymorphism/          # Day 5: Payment Processing & Polymorphism Hierarchy
+├── day-06-exception-handling/                # Day 6: Order Processor & Robust Exceptions
+├── day-07-collections-framework/             # Day 7: Library Waitlist & Collection Performance
+├── day-08-collections-framework/             # Day 8: Employee Directory & Map Architectures
+├── day-09-generics/                          # Day 9: Type-safe Generic Toolkit & IO
 ├── day-10-memory-management/                 # Day 10: JVM Memory Lab (-Xss, -Xmx, GC logs, Integer Cache)
 ├── day-11-ai-integration-core-java/          # Day 11: AI Prompting & Code Review Drill
 ├── day-12-assessment-1/                      # Day 12: Core Java Checkpoint & Practical App
