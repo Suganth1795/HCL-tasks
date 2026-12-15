@@ -1,0 +1,8 @@
+server:
+  port: 8081
+
+app:
+  settings:
+    environment-name: Development
+    max-retry-attempts: 5
+    feature-banner: DEV-SANDBOX-MODE

@@ -1,0 +1,8 @@
+server:
+  port: 8082
+
+app:
+  settings:
+    environment-name: Production
+    max-retry-attempts: 2
+    feature-banner: PROD-LIVE-CLUSTER

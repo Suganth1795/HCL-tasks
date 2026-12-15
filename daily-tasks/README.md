@@ -47,6 +47,7 @@ The daily tasks build progressive, real-world mastery in modern Java development
 | **Day 22** | Daily Task 22 | Transactions | ✅ Completed | Bank Transfer Lab: COMMIT, forced failure ROLLBACK, SAVEPOINT, two-session Lost Update demo & SELECT ... FOR UPDATE fix | `day-22: transactions` |
 | **Day 23** | Daily Task 23 | AI Integration (Modern Java + SQL) | ✅ Completed | Validated 3 AI Stream pipelines & 3 AI SQL reports against known datasets; logged defects & corrected versions | `day-23: ai-integration-modern-java` |
 | **Day 25** | Daily Task 25 | Spring Core Concepts | ✅ Completed | NotificationLab: IoC container, constructor injection only, `@Primary` & `@Qualifier`, `@PostConstruct`/`@PreDestroy` lifecycle, singleton vs prototype scopes | `day-25: spring-core-concepts` |
+| **Day 26** | Daily Task 26 | Spring Boot Fundamentals | ✅ Completed | Spring Boot app with Web + Actuator + DevTools starters, `@ConfigurationProperties` (3 settings), `dev`/`prod` YAML profiles, `--debug` auto-configuration report | `day-26: spring-boot-fundamentals` |
 
 ---
 
@@ -128,10 +129,18 @@ daily-tasks/
 │   ├── AI-VALIDATION-LOG.md
 │   └── README.md
 │
-└── day-25-spring-core-concepts/              # Day 25: Spring Core NotificationLab
-    ├── NotificationLab/
-    │   ├── pom.xml
-    │   └── src/main/java/com/hcl/notification/...
+├── day-25-spring-core-concepts/              # Day 25: Spring Core NotificationLab
+│   ├── NotificationLab/
+│   │   ├── pom.xml
+│   │   └── src/main/java/com/hcl/notification/...
+│   └── README.md
+│
+└── day-26-spring-boot-fundamentals/          # Day 26: Spring Boot Starters, Profiles & Actuator
+    ├── pom.xml
+    ├── src/
+    │   ├── main/java/com/hcl/springboot/...
+    │   ├── main/resources/application*.yml
+    │   └── test/java/com/hcl/springboot/ProfileConfigurationTest.java
     └── README.md
 ```
 
