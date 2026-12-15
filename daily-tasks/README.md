@@ -46,6 +46,7 @@ The daily tasks build progressive, real-world mastery in modern Java development
 | **Day 21** | Daily Task 21 | Views, Indexing & Constraints | ✅ Completed | E-commerce integrity constraints, bad-data rejection tests, composite index EXPLAIN before/after, reporting/security views, cascade deletes | `day-21: views-indexing-constraints` |
 | **Day 22** | Daily Task 22 | Transactions | ✅ Completed | Bank Transfer Lab: COMMIT, forced failure ROLLBACK, SAVEPOINT, two-session Lost Update demo & SELECT ... FOR UPDATE fix | `day-22: transactions` |
 | **Day 23** | Daily Task 23 | AI Integration (Modern Java + SQL) | ✅ Completed | Validated 3 AI Stream pipelines & 3 AI SQL reports against known datasets; logged defects & corrected versions | `day-23: ai-integration-modern-java` |
+| **Day 25** | Daily Task 25 | Spring Core Concepts | ✅ Completed | NotificationLab: IoC container, constructor injection only, `@Primary` & `@Qualifier`, `@PostConstruct`/`@PreDestroy` lifecycle, singleton vs prototype scopes | `day-25: spring-core-concepts` |
 
 ---
 
@@ -120,11 +121,17 @@ daily-tasks/
 │   ├── transactions.sql
 │   └── README.md
 │
-└── day-23-ai-integration-modern-java/        # Day 23: AI Stream & SQL Validation Log
-    ├── src/com/hcl/ai/
-    │   └── StreamValidationLab.java
-    ├── sql-validation-reports.sql
-    ├── AI-VALIDATION-LOG.md
+├── day-23-ai-integration-modern-java/        # Day 23: AI Stream & SQL Validation Log
+│   ├── src/com/hcl/ai/
+│   │   └── StreamValidationLab.java
+│   ├── sql-validation-reports.sql
+│   ├── AI-VALIDATION-LOG.md
+│   └── README.md
+│
+└── day-25-spring-core-concepts/              # Day 25: Spring Core NotificationLab
+    ├── NotificationLab/
+    │   ├── pom.xml
+    │   └── src/main/java/com/hcl/notification/...
     └── README.md
 ```
 
