@@ -1,0 +1,97 @@
+{
+  "info": {
+    "_postman_id": "day28-books-api-collection",
+    "name": "Day 28 - Books API (Part 1)",
+    "description": "Postman collection for Day 28 RESTful Books API: CRUD endpoints, query-param search, 201 + Location on create, 204 on delete.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080/api/v1/books"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. List All Books",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}",
+          "host": ["{{baseUrl}}"]
+        }
+      }
+    },
+    {
+      "name": "2. Search Books by Query Params",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}?title=Effective&author=Joshua",
+          "host": ["{{baseUrl}}"],
+          "query": [
+            { "key": "title", "value": "Effective" },
+            { "key": "author", "value": "Joshua" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "3. Get Book by ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["1"]
+        }
+      }
+    },
+    {
+      "name": "4. Create Book (201 + Location Header)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"isbn\": \"978-0596009205\",\n  \"title\": \"Head First Java\",\n  \"author\": \"Kathy Sierra\",\n  \"genre\": \"Programming\",\n  \"publishedYear\": 2005,\n  \"price\": 39.99\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}",
+          "host": ["{{baseUrl}}"]
+        }
+      }
+    },
+    {
+      "name": "5. Update Book (PUT 200 OK)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"isbn\": \"978-0596009205\",\n  \"title\": \"Head First Java (3rd Edition)\",\n  \"author\": \"Kathy Sierra\",\n  \"genre\": \"Programming\",\n  \"publishedYear\": 2022,\n  \"price\": 44.99\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/5",
+          "host": ["{{baseUrl}}"],
+          "path": ["5"]
+        }
+      }
+    },
+    {
+      "name": "6. Delete Book (204 No Content)",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "{{baseUrl}}/5",
+          "host": ["{{baseUrl}}"],
+          "path": ["5"]
+        }
+      }
+    }
+  ]
+}

@@ -48,6 +48,8 @@ The daily tasks build progressive, real-world mastery in modern Java development
 | **Day 23** | Daily Task 23 | AI Integration (Modern Java + SQL) | ✅ Completed | Validated 3 AI Stream pipelines & 3 AI SQL reports against known datasets; logged defects & corrected versions | `day-23: ai-integration-modern-java` |
 | **Day 25** | Daily Task 25 | Spring Core Concepts | ✅ Completed | NotificationLab: IoC container, constructor injection only, `@Primary` & `@Qualifier`, `@PostConstruct`/`@PreDestroy` lifecycle, singleton vs prototype scopes | `day-25: spring-core-concepts` |
 | **Day 26** | Daily Task 26 | Spring Boot Fundamentals | ✅ Completed | Spring Boot app with Web + Actuator + DevTools starters, `@ConfigurationProperties` (3 settings), `dev`/`prod` YAML profiles, `--debug` auto-configuration report | `day-26: spring-boot-fundamentals` |
+| **Day 27** | Daily Task 27 | REST Design Principles | ✅ Completed | School Library REST API design table (`/api/v1`) + critique and fixes for 10 badly designed endpoints | `day-27: rest-design-principles` |
+| **Day 28** | Daily Task 28 | RESTful API Development — Part 1 | ✅ Completed | Books API (`ConcurrentHashMap`, DTO records, mapper, CRUD + query search, `201` + `Location`, `204` delete) + `MockMvc` tests + Postman collection | `day-28: restful-api-development` |
 
 ---
 
@@ -135,12 +137,23 @@ daily-tasks/
 │   │   └── src/main/java/com/hcl/notification/...
 │   └── README.md
 │
-└── day-26-spring-boot-fundamentals/          # Day 26: Spring Boot Starters, Profiles & Actuator
-    ├── pom.xml
-    ├── src/
-    │   ├── main/java/com/hcl/springboot/...
-    │   ├── main/resources/application*.yml
-    │   └── test/java/com/hcl/springboot/ProfileConfigurationTest.java
+├── day-26-spring-boot-fundamentals/          # Day 26: Spring Boot Starters, Profiles & Actuator
+│   ├── pom.xml
+│   ├── src/
+│   │   ├── main/java/com/hcl/springboot/...
+│   │   ├── main/resources/application*.yml
+│   │   └── test/java/com/hcl/springboot/ProfileConfigurationTest.java
+│   └── README.md
+│
+├── day-27-rest-design-principles/            # Day 27: School Library REST API Design & Critique
+│   ├── API-DESIGN-TABLE.md
+│   └── README.md
+│
+└── day-28-restful-api-development/           # Day 28: Books API (CRUD, Search, 201+Location, 204)
+    ├── books-api/
+    │   ├── pom.xml
+    │   └── src/...
+    ├── postman_collection.json
     └── README.md
 ```
 
