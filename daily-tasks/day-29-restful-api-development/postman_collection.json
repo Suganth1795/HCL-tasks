@@ -1,0 +1,91 @@
+{
+  "info": {
+    "_postman_id": "day29-books-api-part2-collection",
+    "name": "Day 29 - Books API (Part 2: Content Negotiation, PATCH, Nested)",
+    "description": "Updated Postman collection adding JSON/XML Accept header content negotiation, PATCH partial updates, and nested /api/v1/authors/{id}/books.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080/api/v1"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Get Book as JSON (Accept: application/json)",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/books/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["books", "1"]
+        }
+      }
+    },
+    {
+      "name": "2. Get Book as XML (Accept: application/xml)",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "application/xml" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/books/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["books", "1"]
+        }
+      }
+    },
+    {
+      "name": "3. Partial Update Book (PATCH /books/3)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Accept", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"price\": 59.99\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/books/3",
+          "host": ["{{baseUrl}}"],
+          "path": ["books", "3"]
+        }
+      }
+    },
+    {
+      "name": "4. Nested Resource - Get Books by Author (/authors/1/books)",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/authors/1/books",
+          "host": ["{{baseUrl}}"],
+          "path": ["authors", "1", "books"]
+        }
+      }
+    },
+    {
+      "name": "5. Nested Resource - Author Books as XML",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "application/xml" }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/authors/1/books",
+          "host": ["{{baseUrl}}"],
+          "path": ["authors", "1", "books"]
+        }
+      }
+    }
+  ]
+}
