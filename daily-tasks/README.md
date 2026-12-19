@@ -51,6 +51,7 @@ The daily tasks build progressive, real-world mastery in modern Java development
 | **Day 27** | Daily Task 27 | REST Design Principles | ✅ Completed | School Library REST API design table (`/api/v1`) + critique and fixes for 10 badly designed endpoints | `day-27: rest-design-principles` |
 | **Day 28** | Daily Task 28 | RESTful API Development — Part 1 | ✅ Completed | Books API (`ConcurrentHashMap`, DTO records, mapper, CRUD + query search, `201` + `Location`, `204` delete) + `MockMvc` tests + Postman collection | `day-28: restful-api-development` |
 | **Day 29** | Daily Task 29 | RESTful API Development — Part 2 | ✅ Completed | Extended Books API: JSON/XML content negotiation (`Accept` header), `PATCH` partial updates, nested `/api/v1/authors/{id}/books` + updated Postman collection | `day-29: restful-api-development` |
+| **Day 30** | Daily Task 30 | Validation & Error Handling | ✅ Completed | Books API DTO Bean Validation, custom `@ValidIsbn` validator, `@RestControllerAdvice` returning RFC 7807 `ProblemDetail` with field errors | `day-30: validation-error-handling` |
 
 ---
 
@@ -157,11 +158,18 @@ daily-tasks/
 │   ├── postman_collection.json
 │   └── README.md
 │
-└── day-29-restful-api-development/           # Day 29: Books API Part 2 (JSON/XML, PATCH, Nested)
+├── day-29-restful-api-development/           # Day 29: Books API Part 2 (JSON/XML, PATCH, Nested)
+│   ├── books-api/
+│   │   ├── pom.xml
+│   │   └── src/...
+│   ├── postman_collection.json
+│   └── README.md
+│
+└── day-30-validation-error-handling/         # Day 30: Bean Validation, @ValidIsbn & ProblemDetail
     ├── books-api/
     │   ├── pom.xml
     │   └── src/...
-    ├── postman_collection.json
+    ├── ERROR-RESPONSE-SAMPLES.md
     └── README.md
 ```
 
