@@ -1,0 +1,163 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "HCL Library Books API",
+    "description": "RESTful API for managing library books with OpenAPI 3.0 documentation and Swagger UI.",
+    "contact": {
+      "name": "Library API Team",
+      "email": "library-api@example.com"
+    },
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8080",
+      "description": "Local Development Server"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Books",
+      "description": "Operations for browsing, creating, and removing books"
+    }
+  ],
+  "paths": {
+    "/api/v1/books": {
+      "get": {
+        "tags": ["Books"],
+        "summary": "List all books",
+        "description": "Returns all books currently in the catalog.",
+        "operationId": "getAllBooks",
+        "responses": {
+          "200": {
+            "description": "Books retrieved successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": { "$ref": "#/components/schemas/BookResponse" }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": ["Books"],
+        "summary": "Create a new book",
+        "description": "Adds a book to the catalog and returns 201 with Location header.",
+        "operationId": "createBook",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/CreateBookRequest" }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Book created",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/BookResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation failed",
+            "content": {
+              "application/problem+json": {
+                "schema": { "$ref": "#/components/schemas/ProblemDetail" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/books/{id}": {
+      "get": {
+        "tags": ["Books"],
+        "summary": "Get a book by ID",
+        "operationId": "getBookById",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer", "format": "int64", "example": 1 }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Book found",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/BookResponse" }
+              }
+            }
+          },
+          "404": {
+            "description": "Book not found",
+            "content": {
+              "application/problem+json": {
+                "schema": { "$ref": "#/components/schemas/ProblemDetail" }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": ["Books"],
+        "summary": "Delete a book",
+        "operationId": "deleteBook",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer", "format": "int64" }
+          }
+        ],
+        "responses": {
+          "204": { "description": "Book deleted" },
+          "404": { "description": "Book not found" }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CreateBookRequest": {
+        "type": "object",
+        "required": ["isbn", "title", "author", "price"],
+        "properties": {
+          "isbn": { "type": "string", "example": "978-0134685991" },
+          "title": { "type": "string", "example": "Effective Java" },
+          "author": { "type": "string", "example": "Joshua Bloch" },
+          "price": { "type": "number", "format": "double", "example": 48.0 }
+        }
+      },
+      "BookResponse": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer", "format": "int64", "example": 1 },
+          "isbn": { "type": "string", "example": "978-0134685991" },
+          "title": { "type": "string", "example": "Effective Java" },
+          "author": { "type": "string", "example": "Joshua Bloch" },
+          "price": { "type": "number", "format": "double", "example": 48.0 }
+        }
+      },
+      "ProblemDetail": {
+        "type": "object",
+        "properties": {
+          "type": { "type": "string", "format": "uri" },
+          "title": { "type": "string" },
+          "status": { "type": "integer", "format": "int32" },
+          "detail": { "type": "string" },
+          "instance": { "type": "string", "format": "uri" }
+        }
+      }
+    }
+  }
+}
