@@ -52,6 +52,11 @@ The daily tasks build progressive, real-world mastery in modern Java development
 | **Day 28** | Daily Task 28 | RESTful API Development — Part 1 | ✅ Completed | Books API (`ConcurrentHashMap`, DTO records, mapper, CRUD + query search, `201` + `Location`, `204` delete) + `MockMvc` tests + Postman collection | `day-28: restful-api-development` |
 | **Day 29** | Daily Task 29 | RESTful API Development — Part 2 | ✅ Completed | Extended Books API: JSON/XML content negotiation (`Accept` header), `PATCH` partial updates, nested `/api/v1/authors/{id}/books` + updated Postman collection | `day-29: restful-api-development` |
 | **Day 30** | Daily Task 30 | Validation & Error Handling | ✅ Completed | Books API DTO Bean Validation, custom `@ValidIsbn` validator, `@RestControllerAdvice` returning RFC 7807 `ProblemDetail` with field errors | `day-30: validation-error-handling` |
+| **Day 31** | Daily Task 31 | API Documentation | ✅ Completed | Books API Swagger UI (`springdoc-openapi`), `@Operation`/`@ApiResponse`/`@Schema` annotations, exported `openapi.json` | `day-31: api-documentation` |
+| **Day 32** | Daily Task 32 | Spring Data JPA — Part 1 | ✅ Completed | MySQL JPA entity & repository, `findByAuthorContainingIgnoreCase`, `@Query`, Flyway schema migrations (`V1`/`V2`) | `day-32: spring-data-jpa` |
+| **Day 33** | Daily Task 33 | Spring Data JPA — Part 2 | ✅ Completed | `Author <-> Book` relationships, `Pageable` sorting, `JOIN FETCH` N+1 fix, `@Transactional` borrow rollback & `@Version` conflict test | `day-33: spring-data-jpa` |
+| **Day 34** | Daily Task 34 | AI Integration (Spring Boot) | ✅ Completed | Single-prompt CRUD module audited against REST + validation checklist; 6 defects logged & fixed (`AI-REVIEW-LOG.md`) | `day-34: ai-integration-spring-boot` |
+| **Day 35** | Daily Task 35 | Project Build Day — Service 1 | ✅ Completed | Pair code review checklist & PR resolution log against Module 6 Concept Mandate (`PAIR-CODE-REVIEW.md`) | `day-35: project-build-day` |
 
 ---
 
@@ -165,11 +170,33 @@ daily-tasks/
 │   ├── postman_collection.json
 │   └── README.md
 │
-└── day-30-validation-error-handling/         # Day 30: Bean Validation, @ValidIsbn & ProblemDetail
-    ├── books-api/
-    │   ├── pom.xml
-    │   └── src/...
-    ├── ERROR-RESPONSE-SAMPLES.md
+├── day-30-validation-error-handling/         # Day 30: Bean Validation, @ValidIsbn & ProblemDetail
+│   ├── books-api/
+│   │   ├── pom.xml
+│   │   └── src/...
+│   ├── ERROR-RESPONSE-SAMPLES.md
+│   └── README.md
+│
+├── day-31-api-documentation/                 # Day 31: OpenAPI 3.0, Swagger UI & openapi.json
+│   ├── books-api/
+│   ├── openapi.json
+│   └── README.md
+│
+├── day-32-spring-data-jpa/                   # Day 32: JPA, MySQL, Derived Queries & Flyway
+│   ├── books-api/
+│   └── README.md
+│
+├── day-33-spring-data-jpa/                   # Day 33: Relationships, Fetch Join, @Transactional & @Version
+│   ├── books-api/
+│   └── README.md
+│
+├── day-34-ai-integration-spring-boot/        # Day 34: AI CRUD Audit Log & Corrected Module
+│   ├── course-module/
+│   ├── AI-REVIEW-LOG.md
+│   └── README.md
+│
+└── day-35-project-build-day/                 # Day 35: Pair Code Review Checklist & Resolutions
+    ├── PAIR-CODE-REVIEW.md
     └── README.md
 ```
 
