@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+app:
+  jwt:
+    # 256-bit+ HMAC secret (override via JWT_SECRET env var in production)
+    secret: ${JWT_SECRET:hcl-training-jwt-super-secret-key-2026-at-least-32-bytes}
+    access-expiration-ms: 300000      # 5 minutes
+    refresh-expiration-ms: 604800000  # 7 days
