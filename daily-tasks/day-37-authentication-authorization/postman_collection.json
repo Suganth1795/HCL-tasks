@@ -1,0 +1,40 @@
+{
+  "info": {
+    "name": "Day 37 - Secured Books API (RBAC + Custom 401/403)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Unauthenticated GET -> 401 JSON",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/v1/books" }
+    },
+    {
+      "name": "2. USER GET -> 200 OK",
+      "request": {
+        "method": "GET",
+        "auth": { "type": "basic", "basic": [{ "key": "username", "value": "user" }, { "key": "password", "value": "user123" }] },
+        "url": "http://localhost:8080/api/v1/books"
+      }
+    },
+    {
+      "name": "3. USER POST -> 403 Forbidden JSON",
+      "request": {
+        "method": "POST",
+        "auth": { "type": "basic", "basic": [{ "key": "username", "value": "user" }, { "key": "password", "value": "user123" }] },
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"title\":\"Test\",\"author\":\"Tester\"}" },
+        "url": "http://localhost:8080/api/v1/books"
+      }
+    },
+    {
+      "name": "4. ADMIN POST -> 201 Created",
+      "request": {
+        "method": "POST",
+        "auth": { "type": "basic", "basic": [{ "key": "username", "value": "admin" }, { "key": "password", "value": "admin123" }] },
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"title\":\"Admin Item\",\"author\":\"Admin\"}" },
+        "url": "http://localhost:8080/api/v1/books"
+      }
+    }
+  ]
+}

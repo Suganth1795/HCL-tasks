@@ -57,6 +57,9 @@ The daily tasks build progressive, real-world mastery in modern Java development
 | **Day 33** | Daily Task 33 | Spring Data JPA — Part 2 | ✅ Completed | `Author <-> Book` relationships, `Pageable` sorting, `JOIN FETCH` N+1 fix, `@Transactional` borrow rollback & `@Version` conflict test | `day-33: spring-data-jpa` |
 | **Day 34** | Daily Task 34 | AI Integration (Spring Boot) | ✅ Completed | Single-prompt CRUD module audited against REST + validation checklist; 6 defects logged & fixed (`AI-REVIEW-LOG.md`) | `day-34: ai-integration-spring-boot` |
 | **Day 35** | Daily Task 35 | Project Build Day — Service 1 | ✅ Completed | Pair code review checklist & PR resolution log against Module 6 Concept Mandate (`PAIR-CODE-REVIEW.md`) | `day-35: project-build-day` |
+| **Day 36** | Daily Task 36 | Sprint 3 Review — Swagger Demo | ✅ Completed | 5-minute Swagger UI demo script, 2 checkpoint Q&A, and Sprint 3 retrospective notes | `day-36: sprint-3-review` |
+| **Day 37** | Daily Task 37 | Authentication & Authorization | ✅ Completed | Secured Books API: in-DB BCrypt users (`USER`/`ADMIN`), URL & `@PreAuthorize` rules, custom `401`/`403` JSON responses | `day-37: authentication-authorization` |
+| **Day 38** | Daily Task 38 | JWT Authentication | ✅ Completed | `/auth/login`, `/auth/refresh`, `/auth/logout` with 5-min JWTs, `OncePerRequestFilter`, revocation list, sequence diagram & Postman tests | `day-38: jwt-authentication` |
 
 ---
 
@@ -195,8 +198,23 @@ daily-tasks/
 │   ├── AI-REVIEW-LOG.md
 │   └── README.md
 │
-└── day-35-project-build-day/                 # Day 35: Pair Code Review Checklist & Resolutions
-    ├── PAIR-CODE-REVIEW.md
+├── day-35-project-build-day/                 # Day 35: Pair Code Review Checklist & Resolutions
+│   ├── PAIR-CODE-REVIEW.md
+│   └── README.md
+│
+├── day-36-sprint-3-review/                   # Day 36: Swagger Demo Script & Sprint 3 Retro
+│   ├── SPRINT-3-REVIEW-RETRO.md
+│   └── README.md
+│
+├── day-37-authentication-authorization/      # Day 37: Spring Security (BCrypt, RBAC, 401/403 JSON)
+│   ├── books-api/
+│   ├── postman_collection.json
+│   └── README.md
+│
+└── day-38-jwt-authentication/                # Day 38: Stateless JWT Auth, Refresh & Revocation
+    ├── jwt-auth-api/
+    ├── AUTH-FLOW-SEQUENCE.md
+    ├── postman_collection.json
     └── README.md
 ```
 
