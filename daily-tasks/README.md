@@ -60,6 +60,8 @@ The daily tasks build progressive, real-world mastery in modern Java development
 | **Day 36** | Daily Task 36 | Sprint 3 Review — Swagger Demo | ✅ Completed | 5-minute Swagger UI demo script, 2 checkpoint Q&A, and Sprint 3 retrospective notes | `day-36: sprint-3-review` |
 | **Day 37** | Daily Task 37 | Authentication & Authorization | ✅ Completed | Secured Books API: in-DB BCrypt users (`USER`/`ADMIN`), URL & `@PreAuthorize` rules, custom `401`/`403` JSON responses | `day-37: authentication-authorization` |
 | **Day 38** | Daily Task 38 | JWT Authentication | ✅ Completed | `/auth/login`, `/auth/refresh`, `/auth/logout` with 5-min JWTs, `OncePerRequestFilter`, revocation list, sequence diagram & Postman tests | `day-38: jwt-authentication` |
+| **Day 39** | Daily Task 39 | AI Integration (Security) | ✅ Completed | Flaw Hunt audit of 3 AI security configs (`permitAll`, CSRF, hard-coded/weak JWT secret, missing expiry, token logging, IDOR) + hardened Java fixes | `day-39: ai-integration-security` |
+| **Day 40** | Daily Task 40 | JUnit 5 | ✅ Completed | `FeeCalculator` JUnit 5 suite: AAA pattern, lifecycle hooks, `assertAll`/`assertThrows`, `@ParameterizedTest` (`@CsvSource` 10 cases + `@MethodSource`) | `day-40: junit-5` |
 
 ---
 
@@ -211,10 +213,22 @@ daily-tasks/
 │   ├── postman_collection.json
 │   └── README.md
 │
-└── day-38-jwt-authentication/                # Day 38: Stateless JWT Auth, Refresh & Revocation
-    ├── jwt-auth-api/
-    ├── AUTH-FLOW-SEQUENCE.md
-    ├── postman_collection.json
+├── day-38-jwt-authentication/                # Day 38: Stateless JWT Auth, Refresh & Revocation
+│   ├── jwt-auth-api/
+│   ├── AUTH-FLOW-SEQUENCE.md
+│   ├── postman_collection.json
+│   └── README.md
+│
+├── day-39-ai-integration-security/           # Day 39: AI Security Flaw Hunt & Hardened Fixes
+│   ├── FLAW-HUNT-REPORT.md
+│   ├── FixedSecurityConfig.java
+│   ├── FixedJwtProvider.java
+│   └── README.md
+│
+└── day-40-junit-5/                           # Day 40: FeeCalculator JUnit 5 Parameterized Suite
+    ├── fee-calculator/
+    │   ├── pom.xml
+    │   └── src/...
     └── README.md
 ```
 
